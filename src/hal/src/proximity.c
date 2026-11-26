@@ -136,7 +136,7 @@ static uint32_t proximitySWinAdd(uint32_t distance)
  */
 static void proximityTask(void* param)
 {
-  uint32_t lastWakeTime;
+  TickType_t lastWakeTime;
 
   vTaskSetApplicationTaskTag(0, (void*)TASK_PROXIMITY_ID_NBR);
 
